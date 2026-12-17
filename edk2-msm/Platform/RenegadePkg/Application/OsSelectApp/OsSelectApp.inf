@@ -1,0 +1,25 @@
+[Defines]
+  INF_VERSION                    = 0x00010019
+  BASE_NAME                      = OsSelectApp
+  FILE_GUID                      = 7b4c2f10-3f8c-4c0a-9f76-0dd51f0c0a01
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = OsSelectAppEntryPoint
+
+[Sources.common]
+  OsSelectApp.c
+
+[LibraryClasses]
+  UefiLib
+  UefiApplicationEntryPoint
+  MemoryAllocationLib
+  BaseMemoryLib
+  BaseLib
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[Protocols]
+  gEfiBlockIoProtocolGuid
+  gEfiLoadedImageProtocolGuid
+  gEfiPartitionInfoProtocolGuid

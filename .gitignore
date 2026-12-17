@@ -1,0 +1,24 @@
+# 设备备份，可能包含个人数据和原始分区
+backups/
+
+# 编译输出与临时工作区
+build-local/
+incomplete-submodule-backup/
+
+# 下载的本地工具链和解包后的工具
+tools/
+
+# 调试日志和串口/Telnet 记录
+logs/
+
+# 刷机包解包、initramfs 修改和临时镜像
+analysis/
+
+# 生成的二进制镜像，建议通过 GitHub Releases 另行发布
+images/
+
+# 本地配置和密钥（禁止上传）
+*.pem
+*.key
+*token*
+*secret*
